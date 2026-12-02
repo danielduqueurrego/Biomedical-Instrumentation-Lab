@@ -1,0 +1,79 @@
+Board,Designator,Component,Quantity,Unit,Unit price (USD),Total (USD),Source,Material type
+Main board,C1,"470 pF capacitor, 0603, CL10B471KB8NNNC (Samsung)",1,pcs,0.0075,0.01,LCSC C22396,Ceramic
+Main board,C2,"1 nF capacitor, 0402, TCC0402X7R102M500AT (CCTC)",1,pcs,0.0040,0.00,LCSC C696907,Ceramic
+Main board,C3,"100 nF capacitor, 0603, CL10B104KB8NNNC (Samsung)",1,pcs,0.0160,0.02,LCSC C1591,Ceramic
+Main board,C4,"1 uF capacitor, 0603, CL10B105KB8NQNC (Samsung)",1,pcs,0.0356,0.04,LCSC C5199872,Ceramic
+Main board,C5,"100 nF capacitor, 0402, FCC0402B104K160AT (FOJAN)",1,pcs,0.0065,0.01,LCSC C5137468,Ceramic
+Main board,"J1, J2, J9, J10","Arduino stacking-header kit (1x10, two 1x8, 1x6), 85 (Adafruit)",1,pcs,1.9500,1.95,DigiKey 1528-1074-ND,Composite
+Main board,J3,"2x5 female socket, MTF185-205SY3-S01 (MINTRON)",1,pcs,0.1976,0.20,LCSC C358739,Composite
+Main board,"J4, J8","1x3 female socket, PM254V-11-03-H85 (XFCN)",2,pcs,0.0618,0.12,LCSC C541850,Composite
+Main board,"J5, J7","1x2 female socket, ZX-PM2.54-1-2PY (Megastar)",2,pcs,0.0923,0.18,LCSC C7499322,Composite
+Main board,J6,"Single-position female socket, X5511FV-01-C30D743-0743 (XKB Connection)",1,pcs,0.0451,0.05,LCSC C5146761,Composite
+Main board,J11,"3.5-mm audio jack, PJ-327F-J (SHOU HAN)",1,pcs,0.1485,0.15,LCSC C17701694,Composite
+Main board,J12,"12-position PHD header, S12B-PHDSS(LF)(SN) (JST)",1,pcs,0.3406,0.34,LCSC C161673,Composite
+Main board,LED1,"Blue LED, 0603, XL-1608UBC-04 (XINGLIGHT)",1,pcs,0.0043,0.00,LCSC C965807,Semiconductor
+Main board,"LED2, LED3","Green LED, 0603, XL-1608UGC-04 (XINGLIGHT)",2,pcs,0.0050,0.01,LCSC C965804,Semiconductor
+Main board,"R1, R10","2.2 MOhm resistor, 0603, 5%, FRC0603J225TS (FOJAN)",2,pcs,0.0024,0.00,LCSC C2930031,Ceramic
+Main board,"R2, R9","180 kOhm resistor, 0603, FRC0603F1803TS (FOJAN)",2,pcs,0.0026,0.01,LCSC C2906999,Ceramic
+Main board,R3,"390 kOhm resistor, 0603, 0603WAF3903T5E (UNI-ROYAL)",1,pcs,0.0035,0.00,LCSC C23150,Ceramic
+Main board,"R4, R5","1 MOhm resistor, 0603, FRC0603F1004TS (FOJAN)",2,pcs,0.0025,0.01,LCSC C2907003,Ceramic
+Main board,"R6, R7, R13-R16","10 kOhm resistor, 0603, FRC0603F1002TS (FOJAN)",6,pcs,0.0040,0.02,LCSC C2906982,Ceramic
+Main board,"R8, R11","180 Ohm resistor, 0603, 5%, FRC0603J181TS (FOJAN)",2,pcs,0.0020,0.00,LCSC C2907110,Ceramic
+Main board,R12,"1 kOhm resistor, 0603, FRC0603F1001TS (FOJAN)",1,pcs,0.0045,0.00,LCSC C2907002,Ceramic
+Main board,"SW1, SW2","Single-position switch, DSIC01LS-P (XKB Connection)",2,pcs,0.3319,0.66,LCSC C600988,Composite
+Main board,SW3,"Four-position DIP switch, 2.54-4P TPGT (SHOU HAN)",1,pcs,0.4010,0.40,LCSC C6331176,Composite
+Main board,U1,MPXV5100DP differential pressure sensor (NXP; now STMicroelectronics),1,pcs,16.2670,16.27,DigiKey MPXV5100DP-ND,Semiconductor
+Main board,U2,XGZP160201S pressure sensor (CFSensor),1,pcs,1.2000,1.20,DigiKey 5611-XGZP160201S-ND,Semiconductor
+Main board,U3,AD8232ACPZ-R7 biopotential front end (Analog Devices),1,pcs,4.4100,4.41,DigiKey 505-AD8232ACPZ-R7CT-ND,Semiconductor
+Main board,-,"Main-board PCB, four-layer",1,pcs,1.6300,1.63,JLCPCB,Composite
+"Filter modules (each of ECG, EMG, EEG)","C1, C2","470 nF capacitor, 0603, CL10B474KA8NNNC (Samsung)",2,pcs,0.0311,0.06,LCSC C1623,Ceramic
+"Filter modules (each of ECG, EMG, EEG)",J1,"1x4 female socket, PM254V-11-04-H85 (XFCN)",1,pcs,0.0668,0.07,LCSC C541851,Composite
+"Filter modules (each of ECG, EMG, EEG)",J2,"2x5 IDC header, 2.54-2*5P (BOOMELE)",1,pcs,0.0803,0.08,LCSC C5665,Composite
+"Filter modules (each of ECG, EMG, EEG)",-,"Module PCB, four-layer",1,pcs,1.2400,1.24,JLCPCB,Composite
+ECG module,C3,"3.3 nF capacitor, 0603, CL10B332KB8NNNC (Samsung)",1,pcs,0.0086,0.01,LCSC C1613,Ceramic
+ECG module,C4,"22 nF capacitor, 0603, CL10B223KB8NNNC (Samsung)",1,pcs,0.0151,0.02,LCSC C21122,Ceramic
+ECG module,"R1, R2","4.7 MOhm resistor, 0603, FRC0603F4704TS (FOJAN)",2,pcs,0.0029,0.01,LCSC C2930153,Ceramic
+ECG module,R3,"680 kOhm resistor, 0603, FRC0603F6803TS (FOJAN)",1,pcs,0.0030,0.00,LCSC C2907061,Ceramic
+ECG module,"R4, R5","180 kOhm resistor, 0603, FRC0603F1803TS (FOJAN)",2,pcs,0.0026,0.01,LCSC C2906999,Ceramic
+ECG module,R6,"1 MOhm resistor, 0603, FRC0603F1004TS (FOJAN)",1,pcs,0.0025,0.00,LCSC C2907003,Ceramic
+ECG module,R7,"100 kOhm resistor, 0603, FRC0603F1003TS (FOJAN)",1,pcs,0.0026,0.00,LCSC C2906980,Ceramic
+EMG module,C3,"270 pF capacitor, 0603, NP0, CC0603JRNPO9BN271 (Yageo)",1,pcs,0.0159,0.02,LCSC C107046,Ceramic
+EMG module,C4,"1 nF capacitor, 0603, NP0, CC0603JRNPO9BN102 (Yageo)",1,pcs,0.0179,0.02,LCSC C106246,Ceramic
+EMG module,"R1, R2","200 kOhm resistor, 0603, FRC0603F2003TS (FOJAN)",2,pcs,0.0030,0.01,LCSC C2907009,Ceramic
+EMG module,R3,"27 kOhm resistor, 0603, FRC0603F2702TS (FOJAN)",1,pcs,0.0027,0.00,LCSC C2930084,Ceramic
+EMG module,R4,"330 kOhm resistor, 0603, FRC0603F3303TS (FOJAN)",1,pcs,0.0029,0.00,LCSC C2907027,Ceramic
+EMG module,"R5, R6","1 MOhm resistor, 0603, FRC0603F1004TS (FOJAN)",2,pcs,0.0025,0.01,LCSC C2907003,Ceramic
+EMG module,R7,"100 kOhm resistor, 0603, FRC0603F1003TS (FOJAN)",1,pcs,0.0026,0.00,LCSC C2906980,Ceramic
+EEG module,C3,"10 nF capacitor, 0603, FCC0603B103K500CT (FOJAN)",1,pcs,0.0113,0.01,LCSC C5137477,Ceramic
+EEG module,C4,"68 nF capacitor, 0603, CC0603KRX7R9BB683 (Yageo)",1,pcs,0.0102,0.01,LCSC C107098,Ceramic
+EEG module,"R1, R2","1.5 MOhm resistor, 0603, 5%, RC0603JR-071M5L (Yageo)",2,pcs,0.0039,0.01,LCSC C137651,Ceramic
+EEG module,R3,"200 kOhm resistor, 0603, FRC0603F2003TS (FOJAN)",1,pcs,0.0030,0.00,LCSC C2907009,Ceramic
+EEG module,R4,"470 kOhm resistor, 0603, 0603WAF4703T5E (UNI-ROYAL)",1,pcs,0.0089,0.01,LCSC C23178,Ceramic
+EEG module,R5,"180 kOhm resistor, 0603, FRC0603F1803TS (FOJAN)",1,pcs,0.0026,0.00,LCSC C2906999,Ceramic
+EEG module,R6,"150 kOhm resistor, 0603, FRC0603F1503TS (FOJAN)",1,pcs,0.0029,0.00,LCSC C2906993,Ceramic
+EEG module,R7,"22 kOhm resistor, 0603, RC0603FR-0722KL (Yageo)",1,pcs,0.0053,0.01,LCSC C114065,Ceramic
+Notch-filter module,C1-C4,"270 pF capacitor, 0603, NP0, CC0603JRNPO9BN271 (Yageo)",4,pcs,0.0159,0.06,LCSC C107046,Ceramic
+Notch-filter module,J1,"1x4 female socket, PM254V-11-04-H85 (XFCN)",1,pcs,0.0668,0.07,LCSC C541851,Composite
+Notch-filter module,J2,"1x2 female socket, 2.54-1*2P (BOOMELE)",1,pcs,0.0649,0.06,LCSC C49661,Composite
+Notch-filter module,R1-R4,"10 MOhm resistor, 0603, 5%, 0603WAJ0106T5E (UNI-ROYAL)",4,pcs,0.0026,0.01,LCSC C26097,Ceramic
+Notch-filter module,U1,TLV9062IDR dual operational amplifier (Texas Instruments),1,pcs,0.1543,0.15,LCSC C398355,Semiconductor
+Notch-filter module,-,"Notch-module PCB, four-layer",1,pcs,1.2400,1.24,JLCPCB,Composite
+Pulse-oximetry module,J1,"12-position PHD header, S12B-PHDSS(LF)(SN) (JST)",1,pcs,0.3406,0.34,LCSC C161673,Composite
+Pulse-oximetry module,J2,"4-position FPC connector, 0.5 mm, HC-FPC-05-09-4RLTAG (HCTL)",1,pcs,0.1225,0.12,LCSC C5213746,Composite
+Pulse-oximetry module,R1,"680 Ohm resistor, 0603, FRC0603F6800TS (FOJAN)",1,pcs,0.0028,0.00,LCSC C2907062,Ceramic
+Pulse-oximetry module,R2,"560 Ohm resistor, 0603, 0603WAF5600T5E (UNI-ROYAL)",1,pcs,0.0070,0.01,LCSC C23204,Ceramic
+Pulse-oximetry module,R3,"330 Ohm resistor, 0603, FRC0603F3300TS (FOJAN)",1,pcs,0.0031,0.00,LCSC C2933198,Ceramic
+Pulse-oximetry module,U1,ADA4352-2ACPZ-R7 programmable-gain transimpedance amplifier (Analog Devices),1,pcs,8.4600,8.46,DigiKey 505-ADA4352-2ACPZ-R7CT-ND,Semiconductor
+Pulse-oximetry module,U2,SFH 7050A optical sensor (ams-OSRAM),1,pcs,1.7015,1.70,DigiKey 475-SFH7050ACT-ND,Semiconductor
+Pulse-oximetry module,-,"Pulse-oximetry PCB, four-layer",1,pcs,1.2400,1.24,JLCPCB,Composite
+Photodiode board,D1,SFH 2200 photodiode (OSRAM),1,pcs,0.8274,0.83,LCSC C2900212,Semiconductor
+Photodiode board,J1,"4-position FPC connector, 0.5 mm, HC-FPC-05-09-4RLTAG (HCTL)",1,pcs,0.1225,0.12,LCSC C5213746,Composite
+Photodiode board,-,"Photodiode PCB, two-layer",1,pcs,0.2300,0.23,JLCPCB,Composite
+Cables,-,"12-conductor shielded cable, 0.22 mm^2, MP002299 (Multicomp Pro); 25-m spool, USD 83.76",0.91,m,3.3504,3.05,Newark 64AH4224,Composite
+Cables,-,"12-position PHD crimp housing, PHDR-12VS (JST)",2,pcs,0.1196,0.24,LCSC C265391,Polymer
+Cables,-,"PHD crimp terminal, 22-26 AWG, SPHD-001T-P0.5 (JST)",24,pcs,0.0102,0.24,LCSC C246755,Metal
+Cables,-,"4-position FPC cable, 0.5 mm pitch, 5 cm, JS05A-04P-050-3-4 (JUSHUO)",1,pcs,0.0967,0.10,LCSC C5151945,Composite
+Cables,-,"Three-lead electrode cable with 3.5-mm plug, 12970 (SparkFun)",1,pcs,9.6000,9.60,DigiKey 1568-12970-ND,Composite
+Microcontroller (not part of the board set),-,"Arduino UNO R4 WiFi, ABX00087 (Arduino)",1,pcs,25.1410,25.14,DigiKey 1050-ABX00087-ND,Composite
+
+"Notes: unit prices are the prices paid per piece in the quantities purchased for the course (DigiKey invoices Sep 2025 and Mar 2026; LCSC and JLCPCB invoices Jul 2026), except the MP002299 cable (Newark list price, USD 83.76 per 25 m). Shipping, duties, and taxes excluded. Filter-module shared parts are needed once per module (three modules)."

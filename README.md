@@ -1,391 +1,82 @@
-# Biomedical Instrumentation Lab
+# Biomedical Instrumentation Board
 
-> Open educational hardware and software for hands-on biomedical instrumentation laboratories.
+Hardware design files, fabrication files, and bill of materials for the **Biomedical Instrumentation Board**, an Arduino UNO R4 WiFi shield for teaching biopotential (ECG, EMG, EEG-band), pressure, and optical (photoplethysmography) measurements. It was developed for BMEG 420L (Biomedical Instrumentation Laboratory) at West Virginia University.
 
-<p align="center">
-  <a href="https://www.buymeacoffee.com/danielduqueurrego">
-    <img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=danielduqueurrego&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" />
-  </a>
-</p>
-  
-<p align="center">
-  <a href="https://github.com/danielduqueurrego/Biomedical-Instrumentation-Lab">
-    <img src="https://img.shields.io/badge/GitHub_Project-Ongoing-yellow?style=plastic&logo=github">
-  </a>
-  <a href="https://github.com/danielduqueurrego/Biomedical-Instrumentation-Lab/blob/main/LICENSE.txt">
-    <img src="https://img.shields.io/github/license/danielduqueurrego/Biomedical-Instrumentation-Lab?style=plastic">
-  </a>
-  <a href="https://oshwlab.com/dd00055/biomedical-instrumentation-board">
-    <img src="https://img.shields.io/website?url=https%3A%2F%2Foshwlab.com%2Fdd00055%2Fbiomedical-instrumentation-board&style=plastic&logo=easyeda&label=Board%20repo">
-  </a>
-</p>
+| Looking for… | Go to |
+|---|---|
+| **Acquisition software** (Windows desktop app and Arduino UNO R4 WiFi reference firmware) | [WVU Bioinstrumentation Studio](https://github.com/danielduqueurrego/wvu-bioinstrumentation-studio) |
+| **Online PCB project** (view and edit the boards in EasyEDA) | [OSHWLab: Biomedical Instrumentation Board](https://oshwlab.com/dd00055/biomedical-instrumentation-board) |
+| **Hardware files** (this repository) | the folders listed below |
 
-Biomedical Instrumentation Lab is a teaching-focused platform built around a **custom PCB**, **Arduino UNO R4 WiFi firmware**, and a **student-friendly Python GUI** for acquiring, visualizing, and saving physiological signals in the lab.
+> This repository previously held the acquisition software. That code now lives in WVU Bioinstrumentation Studio; the earlier versions remain available in this repository's commit history.
 
 <p align="center">
-  <img src="img/MainBoard.PNG" height="400">
+  <img src="images/assembled_board.png" width="700" alt="Assembled main board on an Arduino UNO R4 WiFi">
 </p>
 
-It is designed to support practical laboratory experiences in:
-
-- **EMG**
-- **ECG**
-- **Pulse oximetry**
-- **Blood pressure**
-- and other analog or multi-phase biomedical sensing activities
-
-
----
-
-## 🚀 Start here first
-
-If you are a student and want the fastest path:
-
-1. Install **Anaconda** (recommended): https://www.anaconda.com/download
-2. Create the `biomed-lab` environment from `python/environment.yml`
-3. Run the **student doctor** launcher
-4. Run the **student GUI** launcher
-
-This keeps setup to one Conda environment plus Arduino tools.
-
-## ✅ Requirements and links
-
-### Hardware
-- **Arduino UNO R4 WiFi**
-- **Biomedical Instrumentation Board (shield)**: https://oshwlab.com/dd00055/biomedical-instrumentation-board
-
-### Software
-- **Anaconda**: https://www.anaconda.com/download
-- **Arduino CLI** docs: https://arduino.github.io/arduino-cli/latest/
-- **Arduino IDE/Board Manager reference**: https://docs.arduino.cc/software/ide-v2/tutorials/ide-v2-board-manager/
-
----
-
-## 👤 Author
-
-<p align="center">
-  <strong>Daniel Duque Urrego</strong><br>
-  Ph.D. Student in Biomedical Engineering<br>
-  West Virginia University
-</p>
-
-<p align="center">
-  Passionate about <strong>biomedical instrumentation</strong>, <strong>open educational hardware</strong>, 
-  <strong>biosignal acquisition</strong>, and creating hands-on tools that help students connect theory with real-world measurement systems.
-  Experience with IMUs and upper limb applications.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/danielduqueu/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://orcid.org/0000-0001-7924-8030">
-    <img src="https://img.shields.io/badge/ORCID-Profile-A6CE39?style=plastic&logo=orcid&logoColor=white" alt="ORCID">
-  </a>
-  <a href="mailto:dd00055@mix.wvu.edu">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=plastic&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://scholar.google.com/citations?user=Nrw8UxUAAAAJ&hl">
-    <img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=plastic&logo=google-scholar&logoColor=white" alt="Google Scholar">
-  </a>
-  <a href="https://github.com/danielduqueurrego">
-    <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=plastic&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
-
----
-
-## 🎯 Why this project exists
-
-Biomedical instrumentation courses often teach important concepts such as signal conditioning, filtering, amplification, sampling, and physiological sensing, but students do not always get a reusable, transparent, and affordable platform they can explore themselves.
-
-This project was created to help close that gap.
-
-The goals are to:
-
-- make biomedical instrumentation more **hands-on**
-- provide a platform that is **transparent and modifiable**
-- reduce barriers for students and instructors
-- support both **teaching** and **iterative development**
-- connect circuit design, embedded acquisition, and signal analysis in one workflow
-
-This repository brings together the hardware, firmware, desktop tools, examples, and documentation needed to support that vision.
-
----
-
-## ✨ Project highlights
-
-- **Custom educational PCB** for biomedical instrumentation labs
-- **Arduino UNO R4 WiFi** firmware workflows
-- **Cross-platform Python GUI** for student acquisition
-- **Minimal setup path** using Conda + Arduino CLI
-- Support for multiple acquisition models:
-  - `CONT_HIGH`
-  - `CONT_MED`
-  - `PHASED_CYCLE`
-- Session presets, validation tools, and example output files
-- Teaching-oriented design with reusable lab workflows
-
----
-
-## 🧩 The board
-
-The current PCB design is published on **OSHWLab**:
-
-**Biomedical Instrumentation Board**  
-[View the current PCB project on OSHWLab](https://oshwlab.com/dd00055/biomedical-instrumentation-board)
-
-<!-- Add a board render or photo here later when a current classroom-ready image is available. -->
-
-This board serves as the hardware foundation for the lab workflows in this repository and is being developed as an open educational platform for biosignal acquisition and instrumentation teaching.
-
----
-
-## 📦 What this repository includes
-
-This repository currently includes:
-
-- reference Arduino firmware for continuous and phased-cycle acquisition
-- generated firmware workflows for student-configured lab sessions
-- a modular Python GUI for student use
-- session presets for common lab types
-- example CSV outputs showing the logging format
-- setup documentation for students and instructors
-- validation checklists and test workflows
-- firmware compile checks and automated software tests
-
-The public repository currently includes the following main areas: `docs`, `examples/session_csv`, `firmware`, `python`, `tests`, and `tools`, along with launch scripts for Linux, macOS, and Windows.
-
----
-
-## ⚙️ How it works
-
-The repository is organized by **acquisition pattern first**, rather than only by sensor type. This allows one software workflow to be reused across several lab activities. The repo’s current architecture and top-level organization reflect this pattern-first approach.
-
-### Acquisition classes
-
-- **CONT_HIGH**  
-  High-rate continuous waveform acquisition  
-  Example: EMG
-
-- **CONT_MED**  
-  Medium-rate continuous waveform acquisition  
-  Examples: ECG, blood pressure, classroom analog demos
-
-- **PHASED_CYCLE**  
-  Multi-phase acquisition where signal meaning depends on timing phase  
-  Example: pulse oximetry
-
-This design helps keep the student experience consistent while still supporting very different lab types.
-
----
-
-## 👩‍🎓 Student workflow
-
-The intended student workflow is:
-
-1. connect the board
-2. launch the GUI
-3. load a lab preset
-4. choose a save folder
-5. compile/upload firmware if needed
-6. start acquisition
-7. save one session CSV
-
-The current public repo already presents a “Start Here” path based on Conda, Arduino CLI, a system check, and launch scripts for Linux, macOS, and Windows.
-
----
-
-## 🚀 Quick start
-
-### 1. Create the Python environment
-
-```bash
-cd python
-conda env create -f environment.yml
-conda activate biomed-lab
-cd ..
-```
-
-### 2. Set up Arduino CLI
-- macOS / Linux
-```bash
-./tools/setup_arduino_cli.sh
-```
-
-- Windows
-```bat
-tools\setup_arduino_cli.bat
-```
-
-### 3. Run the student doctor check
-```bash
-./launch_student_doctor_linux.sh
-```
-
-- macOS
-```bash
-./launch_student_doctor_macos.command
-```
-
-- Windows
-```bat
-launch_student_doctor_windows.bat
-```
-
-If you prefer to run only the package check directly from `python/`, you can still run:
-```bash
-python system_check.py
-```
-
-### 4. Launch the student GUI
-- Linux
-```bash
-./launch_student_gui_linux.sh
-```
-- macOS
-```bash
-./launch_student_gui_macos.command
-```
-- Windows
-```bat
-launch_student_gui_windows.bat
-```
-
-### 5. In the GUI
-- select the detected board and port
-- load a lab preset such as EMG, ECG, Pulse Oximetry, or Blood Pressure
-- choose a save folder
-- compile/upload firmware if needed
-- click Start Acquisition
-
-Each session is saved as a CSV file, and the current repo documentation notes that the logs use row_type values such as `META`, `DATA`, `PHASE`, and `CYCLE`.
-
----
-
-## 🧪 Example applications
-
-This platform is currently designed to support lab activities such as:
-
-- EMG acquisition and live viewing
-- ECG waveform capture
-- Pulse oximetry with phased LED timing
-- Blood pressure and analog pressure waveform acquisition
-- student exploration of sampling, filtering, and signal interpretation
-
----
-
-## 📂 Repository structure
-```
-docs/                 Documentation, setup, lab guides, validation
-examples/session_csv/ Example session output files
-firmware/             Arduino firmware organized by acquisition class
-python/               GUI, acquisition logic, presets, utilities
-tests/                Automated tests
-tools/                Arduino CLI helper scripts
-```
-
-Additional important areas
-`python/acquisition/` – shared protocol, serial, logging, plotting, and preset helpers
-`python/acquisition/student_gui/` – modular student GUI internals
-`python/apps/` – student-facing Python apps
-`python/session_presets/` – reusable session configurations
-`docs/labs/` – classroom-facing lab guides
-`docs/validation/` – validation framework and checklists
-
-These areas are visible in the current public repo and README structure.
-
----
-
-## 🛠️ Current PCB and design workflow
-
-This project combines:
-
-- PCB design and iteration
-- embedded firmware development
-- desktop acquisition software
-- laboratory teaching workflows
-
-The current board design is hosted on OSHWLab and developed as part of an open, education-oriented workflow centered on prototyping and hands-on learning.
-
----
-
-## Screenshots
-
-- **GUI setup**
-<p align="center"> <img src="docs/screenshots/GUI.png" alt="GUI setup screenshot placeholder" width="800"> </p>
-
-- **EMG live plot**
-
-- **Pulse oximetry live plot**
-
-
----
-
-## Sponsors and support
-
-This project is currently supported by:
-|Sponsor|   |
-| --- | --- |
-|WVU Department of Chemical and Biomedical Engineering| <img src="img/WVU CBE.png" alt="WVU CBE Logo" height="200"> |
-| OSHWLab | <img src="img/oshwlab.png" alt="OSHWLab Logo" height="200"> |
-| EasyEDA | <img src="img/EasyEDA_logo.svg" alt="EasyEDA Logo" height="200"> |
-| JLCPCB | <img src="img/JLCPCB_Logo.svg" alt="JLCPCB Logo" height="200"> |
-
-Their support helps advance open, hands-on biomedical engineering education and prototype development.
-
-## Acknowledgments
-
-This project benefits from the broader ecosystem of open hardware, educational prototyping, and accessible design/manufacturing tools that make iterative teaching platforms possible.
-
-Special thanks to the people, platforms, and organizations supporting biomedical engineering education through practical, buildable learning experiences.
-
-## Documentation
-
-For more details, start with:
-
-- `docs/student_setup.md`
-- `docs/arduino_cli_setup.md`
-- `docs/labs/README.md`
-- `docs/acquisition_architecture.md`
-- `docs/sampling_strategy.md`
-- `docs/serial_protocol.md`
-- `docs/generated_firmware_workflow.md`
-- `docs/validation/README.md`
-- `examples/session_csv/README.md`
-
-The current public README also points readers to these same architecture and setup documents.
-
-## Roadmap
-
-Current and future improvements include:
-
-- real GUI screenshots and board photos
-- more polished wiring and lab visuals
-- expanded validation datasets
-- additional reference firmware
-- more analysis examples and lab materials
-- continued refinement of the student acquisition workflow
-
-## Important note
-
-This project is intended for education, prototyping, and research.
-
-It is not a medical device and is not intended for clinical, diagnostic, or therapeutic use.
-
-## Contributing
-
-Suggestions, issues, and contributions are welcome.
-
-If you use this repository in a course, lab, workshop, or educational project, feel free to open an issue or share feedback.
-
-## Citation
-
-If this repository supports your teaching, project, or publication, please cite the repository appropriately and acknowledge the platform where relevant.
-
-## License
-
-See the repository license information for details.
+> **Safety.** This is an educational and prototyping tool, **not a medical device**. It has no galvanic isolation and has not been tested against medical electrical safety standards. When electrodes are attached to a person, power the Arduino from a laptop running on battery with its charger unplugged, and do not connect mains-powered equipment to the circuit at the same time.
+
+## Boards
+
+The EasyEDA Pro project contains seven boards:
+
+| Board | Function | Copper layers | Outline (mm) |
+|---|---|---|---|
+| Main board (AD8232) | Arduino shield: AD8232 front end (U3), 3.5-mm electrode jack (J11), filter-module socket (J3), MPXV5100DP pressure sensor (U1), XGZP160 footprint (U2), gain-select DIP switch (SW3), 12-position JST expansion connector (J12) | 4 | 68.6 × 53.3 |
+| ECG module | Plug-in high-pass + low-pass filter for the AD8232 | 4 | 20.3 × 19.8 |
+| EMG module | Same topology, EMG component values | 4 | 20.3 × 19.8 |
+| EEG module | Same topology, EEG-band component values | 4 | 20.3 × 19.8 |
+| 60 Hz notch module | Optional twin-T notch with TLV9062 buffers; stacks on a filter module output | 4 | 20.3 × 19.8 |
+| Pulse-oximetry module | SFH 7050A sensor (U2) and ADA4352-2 dual transimpedance amplifier (U1); connects to J12 with a 12-wire cable | 4 | 26.2 × 15.4 |
+| Photodiode board | SFH 2200 photodiode (D1) for transmission measurements; connects to the pulse-oximetry module with a 4-position FPC cable | 2 | 6.9 × 15.4 |
+
+The filter topology and component values of the ECG, EMG, and EEG modules follow the open-source AD8232 circuits of Mendes Junior et al., *AD8232 to Biopotentials Sensors: Open Source Project and Benchmark*, Electronics 12(4):833 (2023), https://doi.org/10.3390/electronics12040833.
+
+| Part | ECG | EMG | EEG |
+|---|---|---|---|
+| R1, R2 (high-pass) | 4.7 MΩ | 200 kΩ | 1.5 MΩ |
+| R3 (compensation) | 680 kΩ | 27 kΩ | 200 kΩ |
+| C1, C2 (high-pass) | 470 nF | 470 nF | 470 nF |
+| R4 / R5 (low-pass) | 180 kΩ / 180 kΩ | 330 kΩ / 1 MΩ | 470 kΩ / 180 kΩ |
+| C3 / C4 (low-pass) | 3.3 nF / 22 nF | 270 pF / 1 nF | 10 nF / 68 nF |
+| R6 / R7 (gain) | 1 MΩ / 100 kΩ | 1 MΩ / 100 kΩ | 150 kΩ / 22 kΩ |
+| Nominal high-pass corner | 0.72 Hz | 16.9 Hz | 2.26 Hz |
+| Low-pass −3 dB (low-pass stage) | 112.6 Hz | 512 Hz | 18.2 Hz |
+| Nominal passband gain | 60.8 dB | 60.8 dB | 57.9 dB |
+
+## Folder contents
+
+| Path | Contents |
+|---|---|
+| `easyeda/ProPrj_Biomedical_Instrumentation_Board_2026-12-02.epro2` | Editable EasyEDA Pro project (schematics and PCB layouts of all seven boards). Import it into EasyEDA Pro (desktop or web). |
+| `gerbers/Gerber_<Board>_2026-12-02.zip` | Fabrication files (Gerber + drill), one archive per board, ready to upload to a PCB manufacturer. |
+| `schematics/<Board>_schematic.pdf` | PDF schematics, for viewing without EasyEDA. |
+| `bom/BOM_board_set.csv` | Editable bill of materials: designators, part numbers, suppliers, quantities, and unit prices. |
+| `bom/Supplementary_BOM_Tables.pdf` | Per-board BOM tables comparing the design part numbers with the parts purchased. |
+| `images/` | Photographs of the assembled board and PCB renders. |
+
+The 3D-printable TPU housing for the pulse-oximetry module will be added to this repository.
+
+## Building a board set
+
+1. **Order the PCBs** from the Gerber archives. The boards above were made by JLCPCB; the main board, the filter, notch, and pulse-oximetry modules are four-layer boards, and the photodiode board is two-layer. A solder-paste stencil is recommended for the main board and the pulse-oximetry module.
+2. **Buy the components** in `bom/BOM_board_set.csv`. One board set (main board, three filter modules, notch module, pulse-oximetry module, photodiode board, and cables) cost about **USD 60** in parts and PCBs at the prices paid for the course kits in 2025–2026, excluding the Arduino (about USD 25), shipping, duties, and taxes.
+3. **Assemble the surface-mount parts.** The AD8232 (LFCSP-20) and ADA4352-2 (LFCSP-16) are difficult to solder with an iron; use solder paste with reflow or hot air. Clean flux residue around the high-value resistors of the filter and notch modules (1.5–10 MΩ).
+4. **Install the through-hole connectors**: the Arduino stacking headers (J1, J2, J9, J10) and sockets J3–J8, J11, J12 on the main board; J1 and J2 on each filter module (J2 on the bottom side); J1 and J2 on the notch module.
+5. **Make the cables**: a 12-position JST PHD cable (two PHDR-12VS housings, SPHD-001T-P0.5 crimps, wired pin 1 to pin 1) between J12 on the main board and J1 on the pulse-oximetry module, and a 4-position 0.5-mm FPC cable between the pulse-oximetry module (J2) and the photodiode board (J1).
+6. **Check before power-up**: no shorts between 5 V, 3.3 V, and ground; with SW1 closed, LED2 lights and the REF pin of J3 reads about 1.65 V.
+
+Full build and operation instructions are in the accompanying article (in preparation for *HardwareX*).
+
+## Licenses
+
+- **Hardware** (EasyEDA project, Gerber files, schematics, enclosure): [CERN Open Hardware Licence Version 2 – Strongly Reciprocal (CERN-OHL-S-2.0)](LICENSE-HARDWARE.txt).
+- **Documentation** (this README, bill of materials, images): [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE-DOCUMENTATION.txt).
+- The acquisition software is licensed separately in [WVU Bioinstrumentation Studio](https://github.com/danielduqueurrego/wvu-bioinstrumentation-studio).
+- The West Virginia University logo on the PCB silkscreen is a trademark of the university and is not covered by these licenses.
+
+## Links
+
+- OSHWLab project: https://oshwlab.com/dd00055/biomedical-instrumentation-board
+- Software: https://github.com/danielduqueurrego/wvu-bioinstrumentation-studio
+- Author: Daniel Duque Urrego, West Virginia University
