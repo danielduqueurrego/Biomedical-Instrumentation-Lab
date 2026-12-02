@@ -54,8 +54,12 @@ The filter topology and component values of the ECG, EMG, and EEG modules follow
 | `bom/BOM_board_set.csv` | Editable bill of materials: designators, part numbers, suppliers, quantities, and unit prices. |
 | `bom/Supplementary_BOM_Tables.pdf` | Per-board BOM tables comparing the design part numbers with the parts purchased. |
 | `images/` | Photographs of the assembled board and PCB renders. |
+| `enclosure/PulseOx_Housing.stl` | Print-ready model of the fingertip housing for the pulse-oximetry module and photodiode board (64.2 × 45.1 × 11.4 mm). |
+| `enclosure/PulseOx_Housing.step` | Editable neutral CAD model of the housing (opens in any CAD program). |
+| `enclosure/PulseOx_Housing_assembly.step` | Housing with the pulse-oximetry module, photodiode board, and FPC cable in place, for checking fit. |
+| `enclosure/PulseOx_Housing_Fusion.f3z` | Autodesk Fusion source archive of the assembly (File → Open → Open from my computer in Fusion). |
 
-The 3D-printable TPU housing for the pulse-oximetry module will be added to this repository.
+The housing is printed in a flexible filament (black TPU 95A on an Ultimaker S5 was used for the course kits). It opens like a clip: the pulse-oximetry module sits in a pocket, and the photodiode board press-fits onto two printed pins so that the SFH 2200 faces the SFH 7050A across the fingertip.
 
 ## Building a board set
 
